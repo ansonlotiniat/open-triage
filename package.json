@@ -1,0 +1,26 @@
+{
+  "name": "open-triage",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Explainable emergency department triage with equity-aware priority ranking.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "triage",
+    "health-equity",
+    "clinical-decision-support"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
